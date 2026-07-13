@@ -1,0 +1,14 @@
+{
+  "name": "todor-karparov-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal resume — static site on Cloudflare Pages",
+  "scripts": {
+    "login": "wrangler login",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  }
+}
