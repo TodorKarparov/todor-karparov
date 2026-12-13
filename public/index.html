@@ -1,241 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Todor Karparov — Senior Software Engineer</title>
-<meta name="description" content="Todor Karparov — Senior Software Engineer. Distributed systems and payments infrastructure on AWS. TypeScript, Python, Go. Remote, EU to US-East hours.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Todor Karparov",
-  "jobTitle": "Senior Software Engineer",
-  "email": "mailto:tkarparow@gmail.com",
-  "url": "https://www.linkedin.com/in/todor-karparov",
-  "address": {"@type": "PostalAddress", "addressCountry": "BG"},
-  "alumniOf": "Sofia University St. Kliment Ohridski",
-  "knowsLanguage": ["en", "de", "bg"]
-}
-</script>
-<style>
-  :root {
-    --ink: #1c2128;
-    --muted: #5b6472;
-    --faint: #8b93a1;
-    --accent: #2a5db0;
-    --rule: #e3e6ea;
-    --chip-bg: #f1f4f8;
-    --bg: #ffffff;
-    --wrap-bg: #f6f7f9;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="appearance.js"></script>
+  <title>Todor Karparov — Tech Lead</title>
+  <meta name="description" content="Todor Karparov, Tech Lead at Runa. Distributed systems, payments and AWS. Based in Bulgaria and working remotely across EU and US East Coast hours.">
+  <link rel="preload" href="fonts/Geist.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="resume.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Todor Karparov",
+    "jobTitle": "Tech Lead",
+    "worksFor": {"@type": "Organization", "name": "Runa"},
+    "url": "https://todorkarparov.dev/",
+    "sameAs": ["https://www.linkedin.com/in/todor-karparov"],
+    "address": {"@type": "PostalAddress", "addressCountry": "BG"},
+    "alumniOf": "Sofia University St. Kliment Ohridski",
+    "knowsLanguage": ["en", "de", "bg"]
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --ink: #e6e9ed;
-      --muted: #a8b0bc;
-      --faint: #7d8593;
-      --accent: #7aa5e8;
-      --rule: #2c323b;
-      --chip-bg: #232830;
-      --bg: #16191e;
-      --wrap-bg: #0f1114;
-    }
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { background: var(--wrap-bg); }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink);
-    line-height: 1.55;
-    font-size: 15.5px;
-    -webkit-font-smoothing: antialiased;
-  }
-  .page {
-    max-width: 780px;
-    margin: 0 auto;
-    background: var(--bg);
-    padding: 56px 56px 48px;
-    min-height: 100vh;
-  }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  header h1 { font-size: 30px; letter-spacing: -0.02em; line-height: 1.15; }
-  header .title { font-size: 17px; color: var(--muted); margin-top: 2px; font-weight: 500; }
-  .contact {
-    margin-top: 10px; font-size: 13.5px; color: var(--muted);
-    display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center;
-  }
-  .contact .sep { color: var(--rule); }
-
-  section { margin-top: 34px; }
-  h2 {
-    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--faint); font-weight: 700;
-    padding-bottom: 8px; border-bottom: 1px solid var(--rule); margin-bottom: 16px;
-  }
-  .profile { font-size: 15.5px; }
-
-  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
-  .chip {
-    background: var(--chip-bg); border-radius: 5px; padding: 3px 10px;
-    font-size: 13px; color: var(--muted); white-space: nowrap;
-  }
-
-  .job { margin-bottom: 26px; }
-  .job:last-child { margin-bottom: 0; }
-  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .job-head h3 { font-size: 16.5px; font-weight: 700; }
-  .job-head h3 .co { color: var(--accent); }
-  .job-head .when { font-size: 13px; color: var(--faint); white-space: nowrap; }
-  .job .meta { font-size: 13.5px; color: var(--muted); font-style: italic; margin-top: 3px; }
-  .job ul { margin-top: 10px; padding-left: 18px; }
-  .job li { margin-bottom: 7px; }
-  .job li::marker { color: var(--faint); }
-  .promo { color: var(--muted); font-weight: 500; }
-
-  .two-col { display: flex; gap: 40px; flex-wrap: wrap; }
-  .two-col > div { flex: 1 1 260px; }
-  .plain { font-size: 15px; }
-  .plain .sub { color: var(--muted); font-size: 13.5px; }
-
-  footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--rule);
-    font-size: 12.5px; color: var(--faint); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-
-  .linkbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
-  .linkbtn:hover { text-decoration: underline; }
-
-  @media (max-width: 640px) {
-    .page { padding: 32px 22px; }
-    header h1 { font-size: 25px; }
-  }
-  @media print {
-    html, body { background: #fff; }
-    .page { max-width: none; padding: 0; min-height: 0; }
-    body { font-size: 12px; line-height: 1.4; color: #000; }
-    section { margin-top: 18px; }
-    .job { margin-bottom: 14px; page-break-inside: avoid; }
-    a { color: #000; }
-    footer .no-print { display: none; }
-  }
-</style>
+  </script>
 </head>
 <body>
-<div class="page">
+<main class="wallet">
   <header>
-    <h1>Todor Karparov</h1>
-    <div class="title">Senior Software Engineer</div>
+    <div class="identity">
+      <h1>Todor Karparov</h1>
+      <button id="reader" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+        <span class="reader-body" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/>
+          </svg>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a7 7 0 0 0 10.25 10.25Z"/></svg>
+        </span>
+        <span class="reader-card" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p class="title"><strong>Tech Lead</strong> Payments &amp; distributed systems</p>
+    <p class="profile">I set technical direction for real-time gift card fulfillment and prepaid card systems at Runa, designing distributed payment workflows and driving engineering standards.</p>
+    <p class="location"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Bulgaria · Remote · EU to US East Coast hours</p>
+  </header>
+  <section class="chooser" aria-label="Experience">
+    <div class="prompt"><h2>Experience</h2><span>Select a card <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></div>
+    <div class="deck">
+      <button type="button" class="card job2" data-index="2" aria-controls="job2" aria-pressed="false" aria-label="Paysafe, Feb 2021 – Jul 2022">
+        <span class="company">Paysafe</span>
+        <span class="period">2021 – 2022 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        <span class="since">02 / 2021</span>
+        <span class="holder">Todor Karparov</span>
+      </button>
+      <button type="button" class="card job1" data-index="1" aria-controls="job1" aria-pressed="false" aria-label="SolarEdge Technologies, Jul 2022 – Nov 2023">
+        <span class="company">SolarEdge</span>
+        <span class="period">2022 – 2023 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        <span class="since">07 / 2022</span>
+        <span class="holder">Todor Karparov</span>
+      </button>
+      <button type="button" class="card job0" data-index="0" aria-controls="job0" aria-pressed="true" aria-label="Runa, Nov 2023 – Present">
+        <span class="company">Runa</span>
+        <span class="period">2023 – Present <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        <span class="since">11 / 2023</span>
+        <span class="holder">Todor Karparov</span>
+      </button>
+    </div>
+    <nav aria-label="Contact and résumé">
+      <a class="download" href="Todor-Karparov.pdf" download><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Download PDF</a>
+      <!--email_off--><a href="mailto:tkarparow@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM2 6l10 7 10-7"/></svg>Email</a><!--/email_off-->
+      <a href="https://www.linkedin.com/in/todor-karparov"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>LinkedIn</a>
+      <button id="print" type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM18 12h.01"/></svg>Print</button>
+    </nav>
+  </section>
+  <section class="printer" aria-label="Employment record">
+    <div class="slot"></div>
+    <article id="job0" tabindex="-1">
+      <div class="record"><span>Experience &nbsp;/&nbsp; 03</span><svg class="code" aria-hidden="true" viewBox="0 0 63 16"><rect x="0" width="1" height="16"/><rect x="2" width="1" height="16"/><rect x="4" width="1" height="16"/><rect x="6" width="3" height="16"/><rect x="10" width="1" height="16"/><rect x="14" width="1" height="16"/><rect x="18" width="3" height="16"/><rect x="22" width="1" height="16"/><rect x="26" width="3" height="16"/><rect x="32" width="1" height="16"/><rect x="34" width="1" height="16"/><rect x="36" width="3" height="16"/><rect x="40" width="3" height="16"/><rect x="46" width="1" height="16"/><rect x="48" width="1" height="16"/><rect x="50" width="1" height="16"/><rect x="52" width="3" height="16"/><rect x="58" width="3" height="16"/><rect x="62" width="1" height="16"/></svg></div>
+      <div class="receipt-head">
+        <h2>Runa</h2><p>Nov 2023 – Present</p>
+        <div class="seal">Tech Lead<small>Sep 2026</small></div>
+      </div>
+      <ul class="positions">
+        <li>Tech Lead<i></i><span>Sep 2026 – Present</span></li>
+        <li>Senior Software Engineer<i></i><span>Jan 2026 – Aug 2026</span></li>
+        <li>Software Developer<i></i><span>Nov 2023 – Dec 2025</span></li>
+      </ul>
+      <section>
+        <h3>Selected impact</h3>
+        <div class="item"><h4>Prepaid cards issued<i></i><span>100k+</span></h4>
+          <p>Led Runa’s prepaid card initiative and designed the workflows and monitoring for each stage of the card lifecycle.</p>
+        </div>
+        <div class="item"><h4>Authorization throughput<i></i><span>~100 req/s</span></h4>
+          <p>Built a Go router on EKS for Runa’s largest customer. At launch it handled about 100 authorizations per second, each with a two-second deadline to return a decision to the issuer.</p>
+        </div>
+        <div class="item"><h4>Decimal serialization<i></i><span>Company-wide</span></h4>
+          <p>Authored an RFC that established a company-wide standard for serializing decimal values as strings to prevent rounding errors.</p>
+        </div>
+        <div class="item"><h4>Prepaid card wait time<i></i><span>50s → 15s</span></h4>
+          <p>Moved processing into the background, cutting wait time in the prepaid card flow by about 70%.</p>
+        </div>
+        <div class="item"><h4>Fulfillment incident triage<i></i><span>50%+ faster</span></h4>
+          <p>Used AWS Lambda to decrypt provider requests in bulk, replacing manual work in the monolith’s Flask shell.</p>
+        </div>
+      </section>
+      <section class="details">
+        <h3>Technical leadership</h3>
+        <p>I review system designs across concurrent initiatives, help engineers document technical decisions and keep code changes focused.</p>
+        <p>I led the migration from a Python monolith to AWS Step Functions, Lambda and DynamoDB, and built a test framework for data transformations and failure recovery.</p>
+        <p>I lead coding and system design interviews and wrote the system design preparation guide for candidates.</p>
+      </section>
+      <button type="button" class="next" data-next="1">View SolarEdge<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </article>
+    <article id="job1" tabindex="-1">
+      <div class="record"><span>Experience &nbsp;/&nbsp; 02</span><svg class="code" aria-hidden="true" viewBox="0 0 63 16"><rect x="0" width="1" height="16"/><rect x="2" width="1" height="16"/><rect x="4" width="1" height="16"/><rect x="6" width="3" height="16"/><rect x="10" width="1" height="16"/><rect x="14" width="1" height="16"/><rect x="18" width="3" height="16"/><rect x="22" width="1" height="16"/><rect x="24" width="3" height="16"/><rect x="30" width="1" height="16"/><rect x="32" width="1" height="16"/><rect x="34" width="3" height="16"/><rect x="40" width="1" height="16"/><rect x="42" width="1" height="16"/><rect x="44" width="3" height="16"/><rect x="48" width="3" height="16"/><rect x="54" width="1" height="16"/><rect x="58" width="3" height="16"/><rect x="62" width="1" height="16"/></svg></div>
+      <div class="receipt-head">
+        <h2>SolarEdge Technologies</h2><p>Jul 2022 – Nov 2023</p>
+
+      </div>
+      <p class="summary">I took features from product requirements through technical design and implementation, working across Java services and a large web application.</p>
+      <ul class="positions">
+        <li>Software Developer<i></i><span>Jul 2022 – Nov 2023</span></li>
+      </ul>
+      <section>
+        <h3>Selected work</h3>
+        <div class="item"><h4>Integration testing<i></i><span>Testcontainers</span></h4>
+          <p>Introduced integration tests with Testcontainers to catch problems before shipping changes.</p>
+        </div>
+        <div class="item"><h4>Web architecture<i></i><span>MobX + MVVM</span></h4>
+          <p>Led the switch to MobX and MVVM to make the application easier to read, maintain and extend.</p>
+        </div>
+        <div class="item"><h4>Local development<i></i><span>WSL2 + Linux</span></h4>
+          <p>Wrote a setup script and guide so developers could get their local environments running faster.</p>
+        </div>
+      </section>
+      <section class="details">
+        <h3>Tools</h3>
+        <p>Java 17, Spring, Hibernate, REST, MySQL, Linux, Bash</p>
+      </section>
+      <button type="button" class="next" data-next="2">View Paysafe<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </article>
+    <article id="job2" tabindex="-1">
+      <div class="record"><span>Experience &nbsp;/&nbsp; 01</span><svg class="code" aria-hidden="true" viewBox="0 0 63 16"><rect x="0" width="1" height="16"/><rect x="2" width="1" height="16"/><rect x="4" width="1" height="16"/><rect x="6" width="3" height="16"/><rect x="10" width="1" height="16"/><rect x="14" width="1" height="16"/><rect x="18" width="3" height="16"/><rect x="22" width="1" height="16"/><rect x="26" width="3" height="16"/><rect x="30" width="1" height="16"/><rect x="32" width="1" height="16"/><rect x="34" width="3" height="16"/><rect x="40" width="1" height="16"/><rect x="42" width="1" height="16"/><rect x="46" width="3" height="16"/><rect x="50" width="3" height="16"/><rect x="54" width="1" height="16"/><rect x="58" width="3" height="16"/><rect x="62" width="1" height="16"/></svg></div>
+      <div class="receipt-head">
+        <h2>Paysafe</h2><p>Feb 2021 – Jul 2022</p>
+
+      </div>
+      <p class="summary">I progressed from intern to junior developer, working on bank account verification, geolocation and internal hiring tools.</p>
+      <ul class="positions">
+        <li>Software Developer<i></i><span>Feb 2021 – Jul 2022</span></li>
+      </ul>
+      <section>
+        <h3>Selected work</h3>
+        <div class="item"><h4>Bank accounts<i></i><span>Verification</span></h4>
+          <p>Integrated a third-party service to improve how customers verified their bank accounts.</p>
+        </div>
+        <div class="item"><h4>IP geolocation<i></i><span>MaxMind</span></h4>
+          <p>Implemented IP-based geolocation with MaxMind.</p>
+        </div>
+        <div class="item"><h4>Hiring<i></i><span>Internal tools</span></h4>
+          <p>Built an internal hiring tool for HR that replaced paid subscriptions.</p>
+        </div>
+      </section>
+      <section class="details">
+        <h3>Tools</h3>
+        <p>Java 11, Angular, MySQL, Oracle</p>
+      </section>
+      <button type="button" class="next" data-next="0">View Runa<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </article>
+  </section>
+  <aside>
+    <section><h2>Technical skills</h2><dl>
+      <div><dt>Programming</dt><dd>TypeScript, Python, Go, Java</dd></div>
+      <div><dt>AWS</dt><dd>Step Functions, Lambda, DynamoDB, EKS, CloudWatch</dd></div>
+      <div><dt>Infrastructure</dt><dd>Terraform, Cloudflare Workers, WAF, R2</dd></div>
+      <div><dt>Data &amp; web</dt><dd>PostgreSQL, MySQL, React, Vue.js</dd></div>
+    </dl></section>
+    <section><h2>Education</h2>
+      <p class="degree"><strong>BSc Computer Science</strong><span>2018 – 2022</span></p>
+      <p>Sofia University “St. Kliment Ohridski” (FMI)</p>
+    </section>
+    <section><h2>Languages</h2>
+      <dl class="languages"><div><dt>Bulgarian</dt><dd>Native</dd></div><div><dt>English</dt><dd>C2</dd></div><div><dt>German</dt><dd>C1</dd></div></dl>
+    </section>
+  </aside>
+</main>
+<div id="statement">
+  <header id="print-profile">
+    <div class="name">
+      <h1>Todor Karparov</h1>
+      <svg class="code" aria-hidden="true" viewBox="0 0 63 16"><rect x="0" width="1" height="16"/><rect x="2" width="1" height="16"/><rect x="4" width="1" height="16"/><rect x="6" width="3" height="16"/><rect x="10" width="1" height="16"/><rect x="14" width="1" height="16"/><rect x="18" width="3" height="16"/><rect x="22" width="1" height="16"/><rect x="24" width="3" height="16"/><rect x="30" width="1" height="16"/><rect x="34" width="1" height="16"/><rect x="36" width="3" height="16"/><rect x="40" width="1" height="16"/><rect x="42" width="1" height="16"/><rect x="46" width="3" height="16"/><rect x="50" width="3" height="16"/><rect x="56" width="1" height="16"/><rect x="58" width="3" height="16"/><rect x="62" width="1" height="16"/></svg>
+    </div>
+    <p class="title"><strong>Tech Lead</strong><span>Payments &amp; distributed systems</span></p>
+    <p class="intro">I set technical direction for real-time gift card fulfillment and prepaid card systems at Runa. I design distributed payment workflows, shape system architecture and drive engineering standards across concurrent initiatives.</p>
     <div class="contact">
-      <span>Bulgaria (UTC+2)</span><span class="sep">·</span>
-      <span>Remote — flexible from EU to US-East hours</span><span class="sep">·</span>
-      <a href="mailto:tkarparow@gmail.com">tkarparow@gmail.com</a><span class="sep">·</span>
-      <a href="https://www.linkedin.com/in/todor-karparov">linkedin.com/in/todor-karparov</a>
-      <!-- To add your phone back on a private copy: <span class="sep">·</span><span>+359 889 809 515</span> -->
+      <!--email_off--><a href="mailto:tkarparow@gmail.com">tkarparow@gmail.com</a><!--/email_off-->
+      <a href="https://www.linkedin.com/in/todor-karparov"><span>linkedin.com/in/todor-karparov</span></a>
+      <a href="https://todorkarparov.dev/">todorkarparov.dev</a>
+      <span class="location">Bulgaria · Remote · EU to US East Coast hours</span>
     </div>
   </header>
-
-  <section>
-    <h2>Profile</h2>
-    <p class="profile">Backend engineer focused on distributed systems and payments infrastructure on AWS.
-    At Runa I lead technical initiatives in the consumer domain — high-availability, real-time gift-card
-    fulfillment — driving architecture decisions, design reviews, and observability practices. Promoted to
-    Senior within two years; happiest owning problems end-to-end, from design through rollout to customer impact.</p>
-  </section>
-
-  <section>
-    <h2>Skills</h2>
-    <div class="chips">
-      <span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">Go</span>
-      <span class="chip">Java</span><span class="chip">AWS · Lambda</span><span class="chip">AWS · Step Functions</span>
-      <span class="chip">AWS · DynamoDB</span><span class="chip">AWS · EKS</span><span class="chip">AWS · CloudWatch</span>
-      <span class="chip">Terraform</span><span class="chip">Cloudflare Workers</span>
-      <span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">React</span><span class="chip">Vue.js</span>
-    </div>
-  </section>
-
-  <section>
+  <section id="print-experience">
     <h2>Experience</h2>
+    <article>
+      <div class="heading"><h3>Runa</h3><span>Nov 2023 – Present · Remote</span></div>
+      <ol class="roles" aria-label="Positions at Runa">
+        <li><strong>Tech Lead</strong><span>Sep 2026 – Present</span></li>
+        <li><strong>Senior Software Engineer</strong><span>Jan 2026 – Aug 2026</span></li>
+        <li><strong>Software Developer</strong><span>Nov 2023 – Dec 2025</span></li>
+      </ol>
 
-    <div class="job">
-      <div class="job-head">
-        <h3>Software Developer → Senior Software Engineer <span class="promo">(promoted Jan 2026)</span>, <span class="co">Runa</span></h3>
-        <span class="when">Nov 2023 — Present · Remote</span>
-      </div>
-      <div class="meta">Runa — payments network for digital value (gift cards and prepaid cards); the consumer team owns
-      real-time fulfillment. TypeScript, Python, Go, AWS (Step Functions, Lambda, DynamoDB, EKS, CloudWatch), Terraform,
-      Cloudflare (Workers, WAF, R2)</div>
-      <ul>
-        <li>Lead technical initiatives in the consumer domain — high-availability systems for real-time gift-card
-        fulfillment; drive architectural decisions and design reviews, mentor engineers on observability best practices</li>
-        <li>Lead the prepaid (debit) card initiative (100k+ cards issued to date) — designed the card lifecycle
-        orchestration and the business observability around it</li>
-        <li>Architected and built a collaborative authorization router — a long-running Go service on EKS, chosen over
-        our Node.js/Python serverless defaults after evaluating runtimes — that resolves each card authorization from
-        the issuer to the owning customer and returns their decision within a hard 2s, fail-open budget
-        (~100&nbsp;req/s at launch); delivered under a tight timeline for Runa's largest customer</li>
-        <li>Reduced perceived latency ~70% (50s → 15s) on the most critical user journey by redesigning the flow around
-        asynchronous background processing</li>
-        <li>Led the migration from a legacy Python monolith to serverless orchestration (Step Functions, Lambda,
-        DynamoDB); built a testing framework on Step Functions Local enabling confident validation of data
-        transformations and failure recovery</li>
-        <li>Improved throughput ~20% on a key service by optimizing serialization; introduced MSW integration tests for
-        the consumer web app and third-party clients</li>
-        <li>Automated incident-response and operational procedures, cutting resolution time 50%+ in key workflows; team
-        SME for AWS CloudWatch and observability</li>
-        <li>Bar Raiser; lead both coding and system-design interviews; created the System Design interview preparation
-        resource used by the recruitment team</li>
+      <ul class="work">
+        <li>Led the prepaid card initiative (<strong>100k+ cards issued</strong>). Designed card lifecycle workflows and monitoring.</li>
+        <li>Built a Go authorization router on EKS for Runa’s largest customer. It handled about <strong>100 requests per second</strong> at launch with a hard <strong>two-second deadline</strong> for returning decisions to the issuer.</li>
+        <li>Authored an RFC that established a company-wide standard for serializing decimal values as strings to prevent rounding errors.</li>
+        <li>Cut wait time in the prepaid card flow by about <strong>70% (50 s to 15 s)</strong> with background processing.</li>
+        <li>Triaged fulfillment incidents <strong>over 50% faster</strong> by automating bulk decryption of provider requests.</li>
+        <li>Led the migration from a Python monolith to AWS Step Functions, Lambda and DynamoDB. Built a test framework for data transformations and failure recovery.</li>
+        <li>Lead coding and system design interviews. Wrote the system design preparation guide for candidates.</li>
       </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Software Developer, <span class="co">SolarEdge Technologies</span></h3>
-        <span class="when">Jul 2022 — Nov 2023</span>
-      </div>
-      <div class="meta">Java 17, Spring, Hibernate, REST, MySQL, Linux, Bash, TestContainers</div>
-      <ul>
-        <li>Drove features end-to-end from PRD through design to implementation; introduced TestContainers integration
-        tests to bolster confidence in shipped changes</li>
-        <li>Led the introduction of MobX and MVVM architecture in a large web app, increasing readability,
-        maintainability, and development speed</li>
-        <li>Improved DevX and development speed by introducing WSL2 + Linux local development through a comprehensive
-        setup script and guide</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Software Developer (Intern → Junior), <span class="co">Paysafe</span></h3>
-        <span class="when">Feb 2021 — Jul 2022</span>
-      </div>
-      <div class="meta">Java 11, Angular 10+, MySQL, Oracle RDBMS</div>
-      <ul>
-        <li>Improved the customer bank-account verification flow via a third-party vendor integration; implemented
-        IP-based geolocation with MaxMind</li>
-        <li>Built an internal hiring tool for the HR department, replacing paid subscriptions</li>
-      </ul>
-    </div>
+    </article>
+    <article>
+      <div class="heading"><h3>SolarEdge Technologies</h3><span>Jul 2022 – Nov 2023</span></div>
+      <p class="role">Software Developer</p>
+      <p>Delivered features from requirements through implementation. Introduced Testcontainers integration tests, led the move to MobX and MVVM, and scripted local development setup for WSL2 and Linux.</p>
+      <p class="tools">Java 17, Spring, Hibernate, REST, MySQL, Linux, Bash</p>
+    </article>
+    <article>
+      <div class="heading"><h3>Paysafe</h3><span>Feb 2021 – Jul 2022</span></div>
+      <p class="role">Software Developer · Intern to Junior</p>
+      <p>Integrated a third-party bank account verification service and added IP geolocation with MaxMind. Built an internal hiring tool that replaced paid subscriptions.</p>
+      <p class="tools">Java 11, Angular, MySQL, Oracle</p>
+    </article>
   </section>
-
-  <section>
-    <div class="two-col">
-      <div>
-        <h2>Education</h2>
-        <p class="plain">BSc Computer Science<br>
-        <span class="sub">Sofia University “St. Kliment Ohridski” (FMI) · 2018 – 2022 · Sofia</span></p>
-      </div>
-      <div>
-        <h2>Languages</h2>
-        <p class="plain">English — C2 &nbsp;·&nbsp; German — C1 &nbsp;·&nbsp; Bulgarian — native</p>
-      </div>
-    </div>
+  <section id="print-technical-skills">
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <div><dt>Programming</dt><dd>TypeScript, Python, Go, Java</dd></div>
+      <div><dt>AWS</dt><dd>Step Functions, Lambda, DynamoDB, EKS, CloudWatch</dd></div>
+      <div><dt>Infrastructure</dt><dd>Terraform, Cloudflare Workers, WAF, R2</dd></div>
+      <div><dt>Data &amp; web</dt><dd>PostgreSQL, MySQL, React, Vue.js</dd></div>
+    </dl>
   </section>
-
-  <footer>
-    <span>Todor Karparov · Senior Software Engineer</span>
-    <span class="no-print"><button type="button" id="print" class="linkbtn">Print / save as PDF</button></span>
-  </footer>
+  <div class="background">
+    <section id="print-education">
+      <h2>Education</h2>
+      <p><strong>BSc Computer Science</strong> · 2018 – 2022</p>
+      <p>Sofia University “St. Kliment Ohridski” (FMI)</p>
+    </section>
+    <section id="print-languages">
+      <h2>Languages</h2>
+      <p>Bulgarian (native), English (C2), German (C1)</p>
+    </section>
+  </div>
 </div>
-<script>document.getElementById("print").addEventListener("click",function(){window.print()})</script>
+<script src="wallet.js"></script>
 </body>
 </html>
